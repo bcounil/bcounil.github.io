@@ -30,6 +30,8 @@ function fill(selector, href, text, trackId) {
     a.href = href;
     a.textContent = text;
     a.dataset.goatcounterClick = trackId;
+    // Titre fixe : sans lui, GoatCounter enverrait le texte du lien (l'adresse ou le numéro)
+    a.dataset.goatcounterTitle = trackId;
     slot.replaceWith(a);
   });
 }

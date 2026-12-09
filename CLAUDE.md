@@ -101,7 +101,12 @@ cette protection n'est pas possible ici.
 
 ## Statistiques GoatCounter
 `assets/js/count.js` est une copie du script officiel (licence ISC : garder l'en-tête). Les clics sur le CV et les
-coordonnées sont comptés grâce aux attributs `data-goatcounter-click`. Pour mettre le script à jour : télécharger
+coordonnées sont comptés grâce aux attributs `data-goatcounter-click`.
+- Sans `data-goatcounter-title`, GoatCounter envoie le texte du lien : `contact.js` pose un titre fixe sur les liens
+  e-mail et téléphone pour ne jamais envoyer les coordonnées. Faire de même pour tout lien dont le texte est une donnée personnelle.
+- `early.js` désactive le comptage (`no_onload`) si le navigateur envoie Global Privacy Control ou « Do Not Track ».
+- La page `donnees-personnelles.html` décrit exactement ce qui est collecté. Tout nouveau service, nouvelle donnée
+  envoyée, nouveau stockage dans le navigateur ou changement des réglages GoatCounter oblige à la mettre à jour. Pour mettre le script à jour : télécharger
 https://gc.zgo.at/count.js, remplacer le fichier, puis vérifier la console et l'arrivée de la visite dans GoatCounter.
 
 ## Avant de pousser

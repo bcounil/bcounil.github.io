@@ -35,7 +35,7 @@ Ne jamais publier sans autorisation écrite :
   noms des serveurs et des postes, plan d'adressage IP, nom du réseau WiFi, mots de passe ;
 - numéro de téléphone, adresse personnelle, adresse e-mail personnelle.
 
-Formulations génériques autorisées : « outil de ticketing interne », « l'outil d'inventaire du parc », « base de gestion de parc basée sur GLPI ».
+Formulations génériques autorisées : « outil de ticketing interne », « l'outil d'inventaire du parc », « outil de gestion du parc ».
 Le détail complet est réservé à la version PowerPoint montrée au jury.
 
 ### Vérification de confidentialité
