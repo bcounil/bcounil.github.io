@@ -1,93 +1,78 @@
-// Point d'entrée de la page d'accueil.
+// Point d'entrée de toutes les pages.
 
 import { initContact } from './contact.js';
+import { initFilters, initPreview } from './projects.js';
 import { initMap } from './map.js';
-import { initMotion } from './motion.js';
+import { initSmoothScroll, initDialogs, initMenuButton, initMagnetic, initClock } from './ui.js';
+import { buildIntro, initReveals } from './reveal.js';
+import { playEntrance, initLeave } from './transitions.js';
 
 const root = document.documentElement;
-const motion = root.classList.contains('motion');
-// Si le script arrive tard (connexion lente), le contenu de l'accueil est déjà
-// réapparu tout seul : on ne rejoue pas l'animation d'arrivée.
-const intro = performance.now() < 1900;
+const { gsap, ScrollTrigger, SplitText, DrawSVGPlugin } = window;
+// Les animations ne tournent que si l'utilisateur ne demande pas à les réduire et si GSAP est chargé
+const motion = root.classList.contains('motion') && Boolean(gsap && ScrollTrigger && SplitText);
 
-// ---------- En-tête : bordure au défilement, menu sur téléphone, section en cours ----------
-function initHeader() {
-  const header = document.querySelector('.site-header');
-  const toggle = document.querySelector('.nav-toggle');
-  const nav = document.getElementById('site-nav');
-
-  const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
-
-  const setOpen = (open) => {
-    toggle.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-  };
-  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
-  nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
-      setOpen(false);
-      toggle.focus();
-    }
+function showEverything() {
+  // Sans animation : tout le contenu est visible tout de suite
+  root.classList.remove('motion', 'is-first', 'is-entering');
+  root.classList.add('no-motion');
+  document.querySelectorAll('[data-hero], [data-reveal], [data-reveal] > *, [data-reveal-item]').forEach((el) => {
+    el.style.opacity = '';
+    el.style.transform = '';
   });
-
-  // Souligne dans le menu la section affichée à l'écran
-  const links = new Map([...nav.querySelectorAll('a[href^="#"]')].map((a) => [a.getAttribute('href').slice(1), a]));
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        const link = links.get(entry.target.id);
-        if (!link) continue;
-        if (entry.isIntersecting) {
-          links.forEach((a) => { a.classList.remove('is-current'); a.removeAttribute('aria-current'); });
-          link.classList.add('is-current');
-          link.setAttribute('aria-current', 'true');
-        }
-      }
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    links.forEach((_, id) => {
-      const section = document.getElementById(id);
-      if (section) observer.observe(section);
-    });
-  }
 }
 
-// ---------- Fenêtres de détail des projets ----------
-// Les boutons utilisent les attributs « command » et « commandfor » du HTML.
-// Pour les navigateurs qui ne les connaissent pas encore, on fait la même chose en JavaScript.
-function initDialogs() {
-  if (!('command' in HTMLButtonElement.prototype)) {
-    document.querySelectorAll('button[commandfor]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const dialog = document.getElementById(button.getAttribute('commandfor'));
-        if (!dialog) return;
-        const command = button.getAttribute('command');
-        if (command === 'show-modal') dialog.showModal();
-        if (command === 'close') dialog.close();
-      });
-    });
-  }
-  // Fermeture en touchant le fond, si « closedby » n'est pas géré
-  if (!('closedBy' in HTMLDialogElement.prototype)) {
-    document.querySelectorAll('dialog.project-dialog').forEach((dialog) => {
-      dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
-    });
-  }
+// Attend les polices (pour découper les titres aux bons endroits), au plus 1,2 seconde
+function fontsReady() {
+  if (!document.fonts?.ready) return Promise.resolve();
+  return Promise.race([document.fonts.ready, new Promise((resolve) => setTimeout(resolve, 1200))]);
 }
 
-initContact();
-initHeader();
-initDialogs();
+function startStatic() {
+  showEverything();
+  initDialogs(null);
+  initMenuButton(false);
+  initClock();
+  initFilters(false);
+  initMap(false);
+}
 
-if (motion) {
+function startAnimated() {
   root.classList.add('anim-ready');
-  if (!intro) {
-    // Contenu de l'accueil déjà visible : on le laisse tel quel
-    document.querySelectorAll('[data-hero]').forEach((el) => { el.style.opacity = '1'; });
-  }
-  initMotion({ intro });
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  if (DrawSVGPlugin) gsap.registerPlugin(DrawSVGPlugin);
+
+  const lenis = initSmoothScroll();
+  initDialogs(lenis);
+  initMenuButton(true);
+  initMagnetic();
+  initClock();
+  initFilters(true);
+  initPreview();
+  initLeave();
+
+  // Les animations sont préparées une fois les polices prêtes,
+  // pendant que l'écran « Bonjour » ou le rideau est encore affiché.
+  // Le résultat est rangé dans un objet : une animation GSAP a une méthode « then »,
+  // et une promesse qui la renverrait directement attendrait la fin de l'animation.
+  const ready = fontsReady().then(() => {
+    const intro = buildIntro();
+    initReveals();
+    initMap(true);
+    ScrollTrigger.refresh();
+    return { intro };
+  });
+  ready.catch((error) => {
+    console.error(error);
+    showEverything();
+  });
+  playEntrance(() => ready.then(({ intro }) => intro.play()).catch(() => {}));
 }
 
-initMap({ motion });
+try {
+  initContact();
+  if (motion) startAnimated(); else startStatic();
+} catch (error) {
+  console.error(error);
+  showEverything();
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https://bcounil.goatcounter.com; connect-src https://bcounil.goatcounter.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Réveil de mon PC à distance | Baptiste Counil</title>
+  <meta name="description" content="Mon Raspberry Pi réveille mon PC par Wake-on-LAN, même depuis mon téléphone en 4G, puis j'y accède de façon sécurisée.">
+  <meta name="author" content="Baptiste Counil">
+  <meta name="theme-color" content="#f2f0eb">
+  <link rel="canonical" href="https://bcounil.github.io/projets/reveil-pc/">
+  <!-- Version anglaise à venir : ajouter ici les balises hreflang (voir README) -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Baptiste Counil">
+  <meta property="og:url" content="https://bcounil.github.io/projets/reveil-pc/">
+  <meta property="og:title" content="Réveil de mon PC à distance | Baptiste Counil">
+  <meta property="og:description" content="Mon Raspberry Pi réveille mon PC par Wake-on-LAN, même depuis mon téléphone en 4G, puis j'y accède de façon sécurisée.">
+  <meta property="og:image" content="https://bcounil.github.io/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Baptiste Counil, en recherche d'alternance Bac+3 en administration systèmes et réseaux, rentrée 2027">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/vendor/lenis.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/early.js"></script>
+  <script defer src="/assets/vendor/gsap.min.js"></script>
+  <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/vendor/SplitText.min.js"></script>
+  <script defer src="/assets/vendor/lenis.min.js"></script>
+  <script type="module" src="/assets/js/main.js"></script>
+  <script data-goatcounter="https://bcounil.goatcounter.com/count" async src="/assets/js/count.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="curtain" aria-hidden="true"><p class="curtain-text"></p></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/"><span><span class="roll"><span class="roll-text" data-text="Baptiste Counil">Baptiste Counil</span></span></span><span class="brand-copy">© 2026</span></a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul><li><a href="/parcours/"><span class="roll"><span class="roll-text" data-text="Parcours">Parcours</span></span></a></li><li><a href="/competences/"><span class="roll"><span class="roll-text" data-text="Compétences">Compétences</span></span></a></li><li><a href="/projets/" aria-current="page"><span class="roll"><span class="roll-text" data-text="Projets">Projets</span></span></a></li><li><a href="/contact/"><span class="roll"><span class="roll-text" data-text="Contact">Contact</span></span></a></li></ul>
+      </nav>
+      <button class="btn btn-line menu-open-header" type="button" commandfor="menu" command="show-modal" aria-haspopup="dialog"><span class="roll"><span class="roll-text" data-text="Menu">Menu</span></span></button>
+    </div>
+  </header>
+
+  <button class="menu-fab" type="button" commandfor="menu" command="show-modal" aria-haspopup="dialog" aria-label="Ouvrir le menu"><span class="burger" aria-hidden="true"></span></button>
+
+  <dialog class="menu" id="menu" aria-label="Menu" closedby="any">
+    <div class="wrap menu-inner">
+      <div class="menu-top">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Navigation</p>
+        <button class="menu-close" type="button" commandfor="menu" command="close" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <ul class="menu-links"><li><a href="/"><span>Accueil</span><span class="mono">01</span></a></li><li><a href="/parcours/"><span>Parcours</span><span class="mono">02</span></a></li><li><a href="/competences/"><span>Compétences</span><span class="mono">03</span></a></li><li><a href="/projets/" aria-current="page"><span>Projets</span><span class="mono">04</span></a></li><li><a href="/contact/"><span>Contact</span><span class="mono">05</span></a></li></ul>
+      <div class="menu-bottom">
+        <span data-contact="email" class="menu-contact">E-mail affiché avec JavaScript</span>
+        <a href="https://fr.linkedin.com/in/baptiste-counil" rel="me noopener">LinkedIn</a>
+        <a href="/CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv-menu">Mon CV en PDF</a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="contenu">
+    <article>
+      <header class="page-hero wrap">
+        <p class="crumbs" data-hero><a href="/projets/">Projets</a><span aria-hidden="true">/</span><span>Réveil de mon PC à distance</span></p>
+        <h1 class="page-title" data-hero data-reveal="words">Réveil de mon PC à distance</h1>
+        <p class="lead page-lead" data-hero>Mon Raspberry Pi réveille mon PC par Wake-on-LAN, même depuis mon téléphone en 4G, puis j'y accède de façon sécurisée.</p>
+        <dl class="meta" data-hero>
+          <div><dt>Type</dt><dd>Projet perso</dd></div>
+          <div><dt>Domaine</dt><dd>Réseau, accès à distance</dd></div>
+          <div><dt>Technologies</dt><dd>Raspberry Pi, Docker, Pi-hole, Wake-on-LAN</dd></div>
+        </dl>
+      </header>
+
+      <figure class="wrap case-media" data-reveal="image">
+        <div class="media media-43"><img src="/assets/img/projets/reveil-pc.svg" alt="Illustration du réveil à distance : un téléphone relié par un tunnel à un Raspberry Pi qui allume un PC" width="800" height="1000"></div>
+      </figure>
+
+      <section class="wrap case-block" aria-labelledby="besoin-title">
+        <h2 class="label" id="besoin-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Le besoin</h2>
+        <p class="statement" data-reveal="lines">Allumer mon PC fixe quand je ne suis pas chez moi, puis m'y connecter, sans ouvrir de port sur ma box.</p>
+      </section>
+
+      <section class="wrap case-block" aria-labelledby="fait-title">
+        <h2 class="label" id="fait-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Ce que j'ai fait</h2>
+        <ul class="bullets" data-reveal="stagger"><li>Réinstallation de mon Raspberry Pi Zero 2 W avec Docker. Pi-hole, mon bloqueur de publicités pour tout le réseau, y tourne en conteneur.</li><li>Envoi du paquet Wake-on-LAN depuis le Pi pour réveiller le PC.</li><li>Tailscale en conteneur sur le Pi, configuré en routeur de sous-réseau : le réveil fonctionne aussi depuis mon téléphone en 4G.</li><li>Accès au PC réveillé en SSH ou en Bureau à distance, à travers le tunnel chiffré.</li></ul>
+      </section>
+
+      <section class="wrap case-block" aria-labelledby="tech-title">
+        <h2 class="label" id="tech-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Technologies</h2>
+        <p class="stack-list" data-reveal="fade"><span class="tag">Raspberry Pi</span><span class="tag">Docker</span><span class="tag">Pi-hole</span><span class="tag">Wake-on-LAN</span><span class="tag">Tailscale</span><span class="tag">SSH</span></p>
+      </section>
+
+      <nav class="wrap next-project" aria-label="Projet suivant">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Projet suivant</p>
+        <a class="next-link" href="/projets/tri-mails-ia/" data-reveal="fade">Tri de mes mails par une IA 100&nbsp;% locale</a>
+        <a class="btn btn-line" href="/projets/" data-magnetic><span class="roll"><span class="roll-text" data-text="Tous les projets">Tous les projets</span></span> <span class="btn-count">7</span></a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Contact</p>
+          <p class="footer-title" data-reveal="lines">Parlons de votre <span class="serif">alternance</span></p>
+        </div>
+        <a class="btn-round" href="/contact/" data-magnetic><span>Me contacter</span></a>
+      </div>
+      <div class="footer-contacts">
+        <span class="pill" data-contact="email">E-mail affiché avec JavaScript</span>
+        <span class="pill" data-contact="phone">Téléphone affiché avec JavaScript</span>
+        <a class="pill" href="https://fr.linkedin.com/in/baptiste-counil" rel="me noopener" data-goatcounter-click="contact-linkedin"><span class="roll"><span class="roll-text" data-text="LinkedIn">LinkedIn</span></span></a>
+        <a class="pill" href="/CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv-pied"><span class="roll"><span class="roll-text" data-text="Mon CV en PDF">Mon CV en PDF</span></span></a>
+      </div>
+      <div class="footer-bottom">
+        <div><span class="label">Version</span>2026 © Baptiste Counil. Site fait main, sans cookie.</div>
+        <div><span class="label">Heure locale à Orléans</span><time class="clock" data-clock>Orléans</time></div>
+        <ul class="footer-links">
+          <li><a href="/mentions-legales.html"><span class="roll"><span class="roll-text" data-text="Mentions légales">Mentions légales</span></span></a></li>
+          <li><a href="/donnees-personnelles.html"><span class="roll"><span class="roll-text" data-text="Données personnelles">Données personnelles</span></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

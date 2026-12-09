@@ -8,20 +8,16 @@
   <title>Baptiste Counil | Alternance Bac+3 administrateur systèmes et réseaux</title>
   <meta name="description" content="Baptiste Counil, étudiant en BTS SIO SISR en alternance à la DGFiP. Je cherche une alternance Bac+3 en administration systèmes et réseaux pour la rentrée 2027.">
   <meta name="author" content="Baptiste Counil">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="theme-color" content="#f2f0eb">
   <link rel="canonical" href="https://bcounil.github.io/">
-  <!-- Version anglaise à venir : décommenter quand docs/en/index.html existera
-  <link rel="alternate" hreflang="fr" href="https://bcounil.github.io/">
-  <link rel="alternate" hreflang="en" href="https://bcounil.github.io/en/">
-  -->
+  <!-- Version anglaise à venir : ajouter ici les balises hreflang (voir README) -->
 
-  <!-- Aperçu du lien sur LinkedIn et les autres réseaux (Open Graph) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Baptiste Counil">
   <meta property="og:url" content="https://bcounil.github.io/">
-  <meta property="og:title" content="Baptiste Counil, futur administrateur systèmes et réseaux">
-  <meta property="og:description" content="BTS SIO SISR en alternance à la DGFiP. Je cherche une alternance Bac+3 en administration systèmes et réseaux pour la rentrée 2027.">
+  <meta property="og:title" content="Baptiste Counil | Alternance Bac+3 administrateur systèmes et réseaux">
+  <meta property="og:description" content="Baptiste Counil, étudiant en BTS SIO SISR en alternance à la DGFiP. Je cherche une alternance Bac+3 en administration systèmes et réseaux pour la rentrée 2027.">
   <meta property="og:image" content="https://bcounil.github.io/assets/img/og-image.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
@@ -29,739 +25,167 @@
   <meta property="og:image:alt" content="Baptiste Counil, en recherche d'alternance Bac+3 en administration systèmes et réseaux, rentrée 2027">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="modulepreload" href="assets/vendor/anime.esm.min.js">
-  <script src="assets/js/early.js"></script>
-  <script type="module" src="assets/js/main.js"></script>
-  <script data-goatcounter="https://bcounil.goatcounter.com/count" async src="assets/js/count.js"></script>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/vendor/lenis.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/early.js"></script>
+  <script defer src="/assets/vendor/gsap.min.js"></script>
+  <script defer src="/assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/vendor/SplitText.min.js"></script>
+  <script defer src="/assets/vendor/lenis.min.js"></script>
+  <script type="module" src="/assets/js/main.js"></script>
+  <script data-goatcounter="https://bcounil.goatcounter.com/count" async src="/assets/js/count.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <div class="curtain" aria-hidden="true"><p class="curtain-text"></p></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Baptiste Counil, retour en haut de page">
-        <span class="brand-mark" aria-hidden="true">bc</span>
-        <span>Baptiste Counil</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="nav-toggle-bars" aria-hidden="true"></span>
-        <span>Menu</span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Sections de la page">
-        <ul>
-          <li><a href="#parcours">Parcours</a></li>
-          <li><a href="#competences">Compétences</a></li>
-          <li><a href="#projets">Projets</a></li>
-          <li><a href="#formation">Formation</a></li>
-          <li><a href="#mobilite">Mobilité</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+      <a class="brand" href="/"><span><span class="roll"><span class="roll-text" data-text="Baptiste Counil">Baptiste Counil</span></span></span><span class="brand-copy">© 2026</span></a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul><li><a href="/parcours/"><span class="roll"><span class="roll-text" data-text="Parcours">Parcours</span></span></a></li><li><a href="/competences/"><span class="roll"><span class="roll-text" data-text="Compétences">Compétences</span></span></a></li><li><a href="/projets/"><span class="roll"><span class="roll-text" data-text="Projets">Projets</span></span></a></li><li><a href="/contact/"><span class="roll"><span class="roll-text" data-text="Contact">Contact</span></span></a></li></ul>
       </nav>
+      <button class="btn btn-line menu-open-header" type="button" commandfor="menu" command="show-modal" aria-haspopup="dialog"><span class="roll"><span class="roll-text" data-text="Menu">Menu</span></span></button>
     </div>
   </header>
 
+  <button class="menu-fab" type="button" commandfor="menu" command="show-modal" aria-haspopup="dialog" aria-label="Ouvrir le menu"><span class="burger" aria-hidden="true"></span></button>
+
+  <dialog class="menu" id="menu" aria-label="Menu" closedby="any">
+    <div class="wrap menu-inner">
+      <div class="menu-top">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Navigation</p>
+        <button class="menu-close" type="button" commandfor="menu" command="close" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <ul class="menu-links"><li><a href="/" aria-current="page"><span>Accueil</span><span class="mono">01</span></a></li><li><a href="/parcours/"><span>Parcours</span><span class="mono">02</span></a></li><li><a href="/competences/"><span>Compétences</span><span class="mono">03</span></a></li><li><a href="/projets/"><span>Projets</span><span class="mono">04</span></a></li><li><a href="/contact/"><span>Contact</span><span class="mono">05</span></a></li></ul>
+      <div class="menu-bottom">
+        <span data-contact="email" class="menu-contact">E-mail affiché avec JavaScript</span>
+        <a href="https://fr.linkedin.com/in/baptiste-counil" rel="me noopener">LinkedIn</a>
+        <a href="/CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv-menu">Mon CV en PDF</a>
+      </div>
+    </div>
+  </dialog>
+
   <main id="contenu">
-    <!-- ===================== Accueil ===================== -->
-    <section class="hero" id="top" aria-labelledby="hero-name">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div class="hero-text">
-            <p class="status" data-hero><span class="led" aria-hidden="true"></span>Disponible en septembre 2027</p>
-            <h1 class="hero-name" id="hero-name" data-hero>Baptiste Counil</h1>
-            <p class="hero-title" data-hero>Étudiant BTS SIO SISR, en recherche d'alternance Bac+3 Administrateur systèmes et réseaux, rentrée 2027</p>
-            <p class="hero-pitch" data-hero>En alternance à la DGFiP, j'interviens en support de niveau 2 sur un parc d'environ 1&nbsp;000 postes répartis sur plusieurs sites. Je veux maintenant monter en compétences sur les serveurs et l'infrastructure réseau.</p>
-            <div class="hero-actions" data-hero>
-              <a class="btn btn-primary" href="CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv" data-goatcounter-title="Téléchargement du CV">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-                Télécharger mon CV <span class="btn-note">PDF</span>
-              </a>
-              <a class="btn btn-ghost" href="#contact">Me contacter</a>
-            </div>
-          </div>
-
-          <div class="topology" data-hero aria-hidden="true">
-            <svg class="topology-svg" viewBox="0 0 400 400" focusable="false">
-              <g class="topology-links">
-                <path class="topology-link" d="M200 50 L330 125"/>
-                <path class="topology-link" d="M330 275 L200 350"/>
-                <path class="topology-link" d="M70 275 L70 125"/>
-                <path class="topology-link is-core" d="M200 200 L200 50"/>
-                <path class="topology-link is-core" d="M200 200 L330 125"/>
-                <path class="topology-link is-core" d="M200 200 L330 275"/>
-                <path class="topology-link is-core" d="M200 200 L200 350"/>
-                <path class="topology-link is-core" d="M200 200 L70 275"/>
-                <path class="topology-link is-core" d="M200 200 L70 125"/>
-              </g>
-              <g class="topology-packets">
-                <circle class="topology-packet" r="3.5" cx="0" cy="0" opacity="0"/>
-                <circle class="topology-packet is-signal" r="3.5" cx="0" cy="0" opacity="0"/>
-                <circle class="topology-packet" r="3.5" cx="0" cy="0" opacity="0"/>
-              </g>
-              <g class="topology-node"><rect x="157" y="35" width="86" height="30" rx="6"/><text x="200" y="54.5" text-anchor="middle">AD / GPO</text></g>
-              <g class="topology-node"><rect x="299" y="110" width="62" height="30" rx="6"/><text x="330" y="129.5" text-anchor="middle">VLAN</text></g>
-              <g class="topology-node"><rect x="287" y="260" width="86" height="30" rx="6"/><text x="330" y="279.5" text-anchor="middle">nftables</text></g>
-              <g class="topology-node"><rect x="160" y="335" width="80" height="30" rx="6"/><text x="200" y="354.5" text-anchor="middle">Hyper-V</text></g>
-              <g class="topology-node"><rect x="20" y="260" width="100" height="30" rx="6"/><text x="70" y="279.5" text-anchor="middle">PowerShell</text></g>
-              <g class="topology-node"><rect x="35" y="110" width="70" height="30" rx="6"/><text x="70" y="129.5" text-anchor="middle">Debian</text></g>
-            </svg>
-            <figure class="topology-photo">
-              <picture>
-                <source srcset="assets/img/baptiste-counil.webp" type="image/webp">
-                <img src="assets/img/baptiste-counil.jpg" width="191" height="191" alt="Photo de Baptiste Counil, souriant, en t-shirt noir">
-              </picture>
-            </figure>
-          </div>
-        </div>
-
-        <ul class="metrics" aria-label="Quelques repères">
-          <li class="metric" data-hero>
-            <span class="metric-value" data-count="1000" data-prefix="~">~1&nbsp;000</span>
-            <span class="metric-label">postes dans mon périmètre de support</span>
-          </li>
-          <li class="metric" data-hero>
-            <span class="metric-value" data-count="5">5</span>
-            <span class="metric-label">stages en entreprise</span>
-          </li>
-          <li class="metric" data-hero>
-            <span class="metric-value" data-count="7">7</span>
-            <span class="metric-label">projets techniques</span>
-          </li>
-          <li class="metric" data-hero>
-            <span class="metric-value" data-count="504">504</span>
-            <span class="metric-label">points à la certification Pix</span>
-          </li>
-        </ul>
+    <section class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero-top">
+        <p class="badge" data-hero><img src="/assets/img/baptiste-counil.webp" alt="" width="191" height="191">Basé dans le Loiret, permis B</p>
+        <div data-hero><p class="label"><span class="led" aria-hidden="true"></span>Disponible en septembre 2027</p></div>
       </div>
+      <h1 class="hero-name" id="hero-name" data-hero><span class="line">Baptiste</span> <span class="line"><span class="serif">Counil</span></span></h1>
+      <div class="hero-bottom">
+        <p class="hero-title" data-hero>Étudiant BTS SIO SISR, en recherche d'alternance Bac+3 Administrateur systèmes et réseaux, rentrée 2027</p>
+        <div class="hero-actions" data-hero>
+          <a class="btn btn-dark" href="/CV_Baptiste_Counil.pdf" download data-magnetic data-goatcounter-click="telechargement-cv" data-goatcounter-title="Téléchargement du CV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="roll"><span class="roll-text" data-text="Télécharger mon CV">Télécharger mon CV</span></span> <span class="btn-note">PDF</span></a>
+          <a class="btn btn-line" href="/contact/" data-magnetic><span class="roll"><span class="roll-text" data-text="Me contacter">Me contacter</span></span></a>
+        </div>
+      </div>
+      <p class="label scroll-hint" data-hero><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>Faire défiler</p>
     </section>
 
-    <!-- ===================== Expérience ===================== -->
-    <section class="section" id="parcours" aria-labelledby="parcours-title">
-      <div class="wrap">
-        <div class="section-head" data-section-head>
-          <p class="kicker">02 / parcours</p>
-          <h2 class="section-title" id="parcours-title">Mon expérience</h2>
-          <p class="section-lead">Depuis 2023, du dépannage matériel à l'administration Windows, toujours au contact des utilisateurs et en environnement de production.</p>
-        </div>
-
-        <div class="timeline">
-          <span class="timeline-track" aria-hidden="true"></span>
-          <span class="timeline-progress" aria-hidden="true"></span>
-          <ol class="timeline-list">
-
-          <li class="timeline-item is-current">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="card">
-              <div class="xp-head">
-                <h3 class="xp-org">DGFiP</h3>
-                <p class="xp-date">oct. 2025 à juil. 2027</p>
-              </div>
-              <p class="xp-meta">ESI d'Orléans <span class="tag tag-accent">Alternance</span> <span class="tag tag-signal">En cours</span></p>
-              <ul class="xp-list">
-                <li>Support de niveau 2 sur un parc d'environ 1&nbsp;000 postes répartis sur plusieurs sites</li>
-                <li>Prise en charge et résolution des tickets d'incidents</li>
-                <li>Remplacement et déploiement de postes de travail</li>
-                <li>Administration Windows et diagnostic réseau</li>
-                <li>Préparation de switchs et installation de serveurs</li>
-              </ul>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="card">
-              <div class="xp-head">
-                <h3 class="xp-org">Planet Informatique</h3>
-                <p class="xp-date">févr. 2025</p>
-              </div>
-              <p class="xp-meta">Nogent-le-Rotrou <span class="tag">Stage</span></p>
-              <ul class="xp-list">
-                <li>Remplacement de composants défectueux sur des ordinateurs portables</li>
-                <li>Gestion du stock de pièces de rechange avec l'équipe technique</li>
-              </ul>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="card">
-              <div class="xp-head">
-                <h3 class="xp-org">Koesio Corporate IT</h3>
-                <p class="xp-date">juin 2023, nov. 2023, sept. 2024</p>
-              </div>
-              <p class="xp-meta">Agence de Saran <span class="tag">3 stages</span></p>
-              <ul class="xp-list">
-                <li>Installation et configuration de pare-feu Fortinet pour des collèges</li>
-                <li>Configuration de pare-feu Fortinet et Cisco, et de switchs</li>
-                <li>Configuration et migration de postes de travail</li>
-                <li>Installation de la solution de sécurité WithSecure et formation des utilisateurs</li>
-              </ul>
-            </article>
-          </li>
-
-          <li class="timeline-item is-minor">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="card">
-              <div class="xp-head">
-                <h3 class="xp-org">Allium Beauce Company</h3>
-                <p class="xp-date">juil. 2023 et juil. 2024</p>
-              </div>
-              <p class="xp-meta">Patay <span class="tag">Emploi saisonnier</span></p>
-              <ul class="xp-list">
-                <li>Tri, nettoyage et conditionnement de produits agricoles</li>
-              </ul>
-            </article>
-          </li>
-
-          <li class="timeline-item">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <article class="card">
-              <div class="xp-head">
-                <h3 class="xp-org">Cordon Group</h3>
-                <p class="xp-date">janv. à févr. 2023</p>
-              </div>
-              <p class="xp-meta">Ormes <span class="tag">Stage</span></p>
-              <ul class="xp-list">
-                <li>Maintenance préventive d'équipements électriques et électroniques</li>
-                <li>Câblage et brasure de circuits</li>
-              </ul>
-            </article>
-          </li>
-          </ol>
+    <section class="section wrap" aria-labelledby="apropos-title">
+      <div class="statement-block">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>À propos</p>
+        <div class="statement-body">
+          <h2 class="statement" id="apropos-title" data-reveal="lines">Du support de niveau 2 à l'administration <span class="serif">systèmes et réseaux.</span></h2>
+          <p class="body-text" data-reveal="fade">En alternance à la DGFiP, j'interviens en support de niveau 2 sur un parc d'environ 1&nbsp;000 postes répartis sur plusieurs sites. Je veux maintenant monter en compétences sur les serveurs et l'infrastructure réseau.</p>
+          <p data-reveal="fade"><a class="link-arrow" href="/parcours/"><span class="roll"><span class="roll-text" data-text="Mon parcours">Mon parcours</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></a></p>
         </div>
       </div>
     </section>
 
-    <!-- ===================== Compétences ===================== -->
-    <section class="section section-alt" id="competences" aria-labelledby="competences-title">
-      <div class="wrap">
-        <div class="section-head" data-section-head>
-          <p class="kicker">03 / compétences</p>
-          <h2 class="section-title" id="competences-title">Mes compétences</h2>
-          <p class="section-lead">Pas de jauge en pourcentage. Pour chaque compétence, j'indique plutôt où je l'ai pratiquée.</p>
-        </div>
-
-        <ul class="legend" aria-label="Légende">
-          <li><span class="pip pip-e" aria-hidden="true">E</span>en entreprise</li>
-          <li><span class="pip pip-f" aria-hidden="true">F</span>en formation</li>
-          <li><span class="pip pip-p" aria-hidden="true">P</span>en projet</li>
-        </ul>
-
-        <div class="skills-grid">
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="16" height="6.5" rx="1.5"/><path d="M8 7.25h.01M8 16.75h.01M12 7.25h4M12 16.75h4"/></svg></span>
-              <h3 class="skill-name">Systèmes</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">Windows 10 et 11 <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en entreprise, en formation et en projet</span></span></li>
-              <li class="chip">Windows Server <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-              <li class="chip">Active Directory, DNS, DHCP <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-              <li class="chip">Stratégies de groupe (GPO) <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-              <li class="chip">Linux Debian <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">Raspberry Pi OS <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-            </ul>
-          </article>
-
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2.5h12V16"/></svg></span>
-              <h3 class="skill-name">Réseaux</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">Configuration de switchs <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">Diagnostic réseau <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">VLAN et routage <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">DHCP <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">ACL et HSRP <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-              <li class="chip">Wake-on-LAN <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-            </ul>
-          </article>
-
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-              <h3 class="skill-name">Sécurité</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">Pare-feu Fortinet <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">Pare-feu Cisco <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">nftables, NAT, DMZ <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-              <li class="chip">WithSecure <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">VPN Tailscale et SSH <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-              <li class="chip">Bases de la cybersécurité (ANSSI) <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-            </ul>
-          </article>
-
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></span>
-              <h3 class="skill-name">Virtualisation</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">Hyper-V <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="visually-hidden">: en formation</span></span></li>
-              <li class="chip">VirtualBox <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">Conteneurs Docker <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-            </ul>
-          </article>
-
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1-1 1.5-3 1.5h-2"/></svg></span>
-              <h3 class="skill-name">Support</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">Tickets d'incidents de niveau 2 <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">Déploiement et migration de postes <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">Diagnostic matériel et logiciel <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-              <li class="chip">Assistance et formation des utilisateurs <span class="chip-pips"><span class="pip pip-e" aria-hidden="true">E</span><span class="visually-hidden">: en entreprise</span></span></li>
-            </ul>
-          </article>
-
-          <article class="card skill-module">
-            <div class="skill-head">
-              <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg></span>
-              <h3 class="skill-name">Scripting</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">PowerShell <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">Batch <span class="chip-pips"><span class="pip pip-f" aria-hidden="true">F</span><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en formation et en projet</span></span></li>
-              <li class="chip">HTML, CSS, JavaScript <span class="chip-pips"><span class="pip pip-p" aria-hidden="true">P</span><span class="visually-hidden">: en projet</span></span></li>
-            </ul>
-          </article>
-        </div>
-      </div>
+    <section class="section section-tight wrap" aria-label="Quelques repères">
+      <ul class="metrics" data-reveal="stagger">
+        <li class="metric"><span class="metric-value" data-count="1000" data-prefix="~">~1&nbsp;000</span><span class="metric-label">postes dans mon périmètre de support</span></li>
+        <li class="metric"><span class="metric-value" data-count="5">5</span><span class="metric-label">stages en entreprise</span></li>
+        <li class="metric"><span class="metric-value" data-count="7">7</span><span class="metric-label">projets techniques</span></li>
+        <li class="metric"><span class="metric-value" data-count="504">504</span><span class="metric-label">points à la certification Pix</span></li>
+      </ul>
     </section>
 
-    <!-- ===================== Projets ===================== -->
-    <section class="section" id="projets" aria-labelledby="projets-title">
-      <div class="wrap">
-        <div class="section-head" data-section-head>
-          <p class="kicker">04 / projets</p>
-          <h2 class="section-title" id="projets-title">Mes projets</h2>
-          <p class="section-lead">Ce que je construis sur mon temps libre ou en formation. Chaque carte indique s'il s'agit d'un projet perso ou d'un projet de BTS. Ouvrez une carte pour le détail.</p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-accent">BTS</span><span class="project-num">01</span></div>
-            <h3 class="project-title">AutoMat, déploiement automatisé de postes</h3>
-            <p class="project-desc">Un script qui prépare un poste Windows 10 ou 11 de bout en bout : deux questions au lancement, puis neuf étapes qui s'enchaînent seules.</p>
-            <p class="stack"><span>Batch</span><span>PowerShell</span><span>WPF</span></p>
-            <button class="project-open" type="button" commandfor="projet-automat" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> du projet AutoMat</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-signal">Perso</span><span class="project-num">02</span></div>
-            <h3 class="project-title">Outils d'aide au support</h3>
-            <p class="project-desc">Une page web qui suit les postes Windows pas à jour, et un lanceur qui regroupe les outils de prise en main à distance.</p>
-            <p class="stack"><span>HTML</span><span>JavaScript</span><span>PowerShell</span></p>
-            <button class="project-open" type="button" commandfor="projet-support" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> des outils d'aide au support</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-signal">Perso</span><span class="project-num">03</span></div>
-            <h3 class="project-title">Réveil de mon PC à distance</h3>
-            <p class="project-desc">Mon Raspberry Pi réveille mon PC par Wake-on-LAN, même depuis mon téléphone en 4G, puis j'y accède de façon sécurisée.</p>
-            <p class="stack"><span>Raspberry Pi</span><span>Pi-hole</span><span>Tailscale</span><span>SSH</span></p>
-            <button class="project-open" type="button" commandfor="projet-wol" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> du réveil de mon PC à distance</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-signal">Perso</span><span class="project-num">04</span></div>
-            <h3 class="project-title">Tri de mes mails par une IA 100&nbsp;% locale</h3>
-            <p class="project-desc">Mes boîtes mail réunies dans Thunderbird et triées par un modèle qui tourne sur mon propre PC. Aucun mail ne part vers un service en ligne.</p>
-            <p class="stack"><span>Thunderbird</span><span>MCP</span><span>Ollama</span></p>
-            <button class="project-open" type="button" commandfor="projet-mails" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> du tri de mes mails par une IA locale</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-signal">Perso</span><span class="project-num">05</span></div>
-            <h3 class="project-title">Labs réseau sous Cisco Packet Tracer</h3>
-            <p class="project-desc">Des maquettes de réseau montées de zéro pour m'entraîner : VLAN, DHCP, ACL, HSRP et routage.</p>
-            <p class="stack"><span>Cisco IOS</span><span>VLAN</span><span>HSRP</span><span>ACL</span></p>
-            <button class="project-open" type="button" commandfor="projet-packet-tracer" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> des labs Packet Tracer</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-accent">BTS</span><span class="project-num">06</span></div>
-            <h3 class="project-title">Pare-feu nftables sous Debian 13</h3>
-            <p class="project-desc">Un pare-feu Linux monté de zéro, avec une DMZ pour isoler les serveurs exposés.</p>
-            <p class="stack"><span>Debian 13</span><span>nftables</span><span>NAT</span><span>DMZ</span></p>
-            <button class="project-open" type="button" commandfor="projet-nftables" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> du pare-feu nftables</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-
-          <article class="card project">
-            <div class="project-top"><span class="tag tag-signal">Perso</span><span class="project-num">07</span></div>
-            <h3 class="project-title">Ce site</h3>
-            <p class="project-desc">Écrit à la main, sans framework, pour que je puisse le maintenir seul. Rien n'est chargé depuis un autre site.</p>
-            <p class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>CSP</span></p>
-            <button class="project-open" type="button" commandfor="projet-site" command="show-modal" aria-haspopup="dialog">Voir le détail<span class="visually-hidden"> de ce site</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          </article>
-        </div>
+    <section class="section wrap" aria-labelledby="selection-title">
+      <div class="section-head split">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Projets sélectionnés</p>
+        <h2 class="h2" id="selection-title" data-reveal="words">Ce que je <span class="serif">construis</span></h2>
       </div>
+      <div class="work-grid">
+          <a class="work-card" href="/projets/automat/" data-reveal-item>
+            <div class="media media-45"><img src="/assets/img/projets/automat.svg" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="work-meta"><h3 class="work-title">AutoMat, déploiement automatisé de postes</h3><span class="tag">BTS</span></div>
+            <p class="work-desc">Un script qui prépare un poste Windows 10 ou 11 de bout en bout : deux questions au lancement, puis neuf étapes qui s'enchaînent seules.</p>
+          </a>
+          <a class="work-card" href="/projets/reveil-pc/" data-reveal-item>
+            <div class="media media-45"><img src="/assets/img/projets/reveil-pc.svg" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="work-meta"><h3 class="work-title">Réveil de mon PC à distance</h3><span class="tag">Perso</span></div>
+            <p class="work-desc">Mon Raspberry Pi réveille mon PC par Wake-on-LAN, même depuis mon téléphone en 4G, puis j'y accède de façon sécurisée.</p>
+          </a>
+          <a class="work-card" href="/projets/pare-feu-nftables/" data-reveal-item>
+            <div class="media media-45"><img src="/assets/img/projets/pare-feu-nftables.svg" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="work-meta"><h3 class="work-title">Pare-feu nftables sous Debian 13</h3><span class="tag">BTS</span></div>
+            <p class="work-desc">Un pare-feu Linux monté de zéro, avec une DMZ pour isoler les serveurs exposés.</p>
+          </a>
+          <a class="work-card" href="/projets/tri-mails-ia/" data-reveal-item>
+            <div class="media media-45"><img src="/assets/img/projets/tri-mails-ia.svg" alt="" width="800" height="1000" loading="lazy"></div>
+            <div class="work-meta"><h3 class="work-title">Tri de mes mails par une IA 100&nbsp;% locale</h3><span class="tag">Perso</span></div>
+            <p class="work-desc">Mes boîtes mail réunies dans Thunderbird et triées par un modèle qui tourne sur mon propre PC. Aucun mail ne part vers un service en ligne.</p>
+          </a>
+      </div>
+      <div class="section-cta"><a class="btn btn-line" href="/projets/" data-magnetic><span class="roll"><span class="roll-text" data-text="Tous les projets">Tous les projets</span></span> <span class="btn-count">7</span></a></div>
     </section>
 
-    <!-- Fenêtres de détail des projets -->
-    <dialog class="project-dialog" id="projet-automat" aria-labelledby="projet-automat-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-accent">BTS</span><h3 class="dialog-title" id="projet-automat-titre">AutoMat, déploiement automatisé de postes</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-automat" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Préparer un poste Windows à la main prend du temps et chaque oubli se paie plus tard. Je voulais un déploiement identique à chaque fois, sans rester devant l'écran.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>Un seul fichier Batch qui lance toute la logique en PowerShell. Seuls les installeurs restent à part.</li>
-            <li>Deux questions au lancement (code PIN BitLocker, imprimantes à installer), puis neuf étapes qui s'enchaînent seules, avec un journal de chaque étape.</li>
-            <li>Une réécriture de la structure du script pour supprimer les blocages de l'interpréteur CMD sur les blocs imbriqués.</li>
-            <li>En cours : une interface graphique WPF au style de Windows 11, pour lancer tout le déploiement ou une seule étape.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>Batch</span><span>PowerShell 5.1</span><span>WPF et XAML</span><span>Windows 10 et 11</span></p>
-        </div>
+    <section class="section wrap" aria-labelledby="xp-title">
+      <div class="section-head split">
+        <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Expérience</p>
+        <h2 class="h2" id="xp-title" data-reveal="words">Mon <span class="serif">parcours</span></h2>
       </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-support" aria-labelledby="projet-support-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-signal">Perso</span><h3 class="dialog-title" id="projet-support-titre">Outils d'aide au support</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-support" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Au support, certaines tâches reviennent chaque semaine : repérer les postes Windows en retard de mises à jour, relancer les utilisateurs, ouvrir le bon outil pour prendre la main à distance.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>Une page web en un seul fichier, sans serveur, qui met en forme la liste des postes non à jour pour suivre les relances.</li>
-            <li>Un lanceur qui rassemble les outils de prise en main à distance de Windows dans une seule fenêtre.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PowerShell</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-wol" aria-labelledby="projet-wol-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-signal">Perso</span><h3 class="dialog-title" id="projet-wol-titre">Réveil de mon PC à distance</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-wol" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Allumer mon PC fixe quand je ne suis pas chez moi, puis m'y connecter, sans ouvrir de port sur ma box.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>Réinstallation de mon Raspberry Pi Zero 2 W avec Docker. Pi-hole, mon bloqueur de publicités pour tout le réseau, y tourne en conteneur.</li>
-            <li>Envoi du paquet Wake-on-LAN depuis le Pi pour réveiller le PC.</li>
-            <li>Tailscale en conteneur sur le Pi, configuré en routeur de sous-réseau : le réveil fonctionne aussi depuis mon téléphone en 4G.</li>
-            <li>Accès au PC réveillé en SSH ou en Bureau à distance, à travers le tunnel chiffré.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>Raspberry Pi</span><span>Docker</span><span>Pi-hole</span><span>Wake-on-LAN</span><span>Tailscale</span><span>SSH</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-mails" aria-labelledby="projet-mails-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-signal">Perso</span><h3 class="dialog-title" id="projet-mails-titre">Tri de mes mails par une IA 100&nbsp;% locale</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-mails" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Trier plusieurs boîtes mail sans confier leur contenu à un service en ligne.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que je mets en place</p>
-          <ul class="dialog-list">
-            <li>Toutes mes boîtes réunies dans Thunderbird.</li>
-            <li>Un pont MCP qui permet à un modèle d'IA de lire et de classer les mails.</li>
-            <li>Un modèle qui tourne avec Ollama sur la carte graphique de mon PC : rien ne sort de chez moi.</li>
-            <li>Objectifs : trier, préparer des réponses en brouillon (jamais d'envoi automatique) et produire un récapitulatif chaque samedi.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>Thunderbird</span><span>MCP</span><span>Ollama</span><span>IA locale</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-packet-tracer" aria-labelledby="projet-packet-tracer-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-signal">Perso</span><h3 class="dialog-title" id="projet-packet-tracer-titre">Labs réseau sous Cisco Packet Tracer</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-packet-tracer" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Pratiquer la configuration Cisco sans matériel, en cassant et en réparant autant que nécessaire.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>Segmentation d'un réseau en VLAN et routage entre ces VLAN.</li>
-            <li>Distribution des adresses par DHCP.</li>
-            <li>Listes de contrôle d'accès (ACL) pour filtrer les flux entre réseaux.</li>
-            <li>Passerelle redondante avec HSRP, testée en coupant un routeur.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>Cisco IOS</span><span>VLAN</span><span>DHCP</span><span>ACL</span><span>HSRP</span><span>Routage</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-nftables" aria-labelledby="projet-nftables-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-accent">BTS</span><h3 class="dialog-title" id="projet-nftables-titre">Pare-feu nftables sous Debian 13</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-nftables" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Protéger un réseau avec un pare-feu Linux et publier un service sans exposer le réseau interne.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>Installation de Debian 13 et écriture des règles nftables, en refusant tout par défaut.</li>
-            <li>Traduction d'adresses (NAT et DNAT) pour rendre un service joignable depuis l'extérieur.</li>
-            <li>Une DMZ avec un reverse proxy et un serveur web, séparée du réseau interne.</li>
-            <li>Validé en évaluation pratique de deux heures, de la machine vierge au pare-feu fonctionnel.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>Debian 13</span><span>nftables</span><span>NAT</span><span>DMZ</span><span>Reverse proxy</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <dialog class="project-dialog" id="projet-site" aria-labelledby="projet-site-titre" closedby="any">
-      <div class="dialog-inner">
-        <div class="dialog-top">
-          <div><span class="tag tag-signal">Perso</span><h3 class="dialog-title" id="projet-site-titre">Ce site</h3></div>
-          <button class="dialog-close" type="button" commandfor="projet-site" command="close" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Le besoin</p>
-          <p>Montrer davantage que ce que permet LinkedIn, avec une page rapide, lisible sur téléphone et sans pistage.</p>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Ce que j'ai fait</p>
-          <ul class="dialog-list">
-            <li>HTML, CSS et JavaScript sans framework, publiés avec GitHub Pages.</li>
-            <li>Une politique de sécurité du contenu (CSP) stricte : aucun script ni style écrit dans la page, rien chargé depuis un autre site.</li>
-            <li>Polices hébergées sur le site, statistiques de visite sans cookie.</li>
-            <li>Animations avec anime.js, coupées si votre appareil demande de réduire les animations.</li>
-            <li>Une carte de France tracée à partir de données géographiques libres, avec la projection conique de Lambert des cartes officielles françaises.</li>
-          </ul>
-        </div>
-        <div class="dialog-section">
-          <p class="dialog-label">Technologies</p>
-          <p class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>anime.js</span><span>CSP</span><span>GitHub Pages</span></p>
-        </div>
-      </div>
-    </dialog>
-
-    <!-- ===================== Formation et certifications ===================== -->
-    <section class="section section-alt" id="formation" aria-labelledby="formation-title">
-      <div class="wrap">
-        <div class="section-head" data-section-head>
-          <p class="kicker">05 / formation</p>
-          <h2 class="section-title" id="formation-title">Formation et certifications</h2>
-        </div>
-
-        <div class="edu-grid">
-          <div>
-            <h3 class="sub-title">Diplômes</h3>
-            <ul class="edu-list">
-              <li class="card edu-item">
-                <p class="xp-date">2025 à 2027, en alternance</p>
-                <p class="edu-name">BTS SIO option SISR</p>
-                <p class="edu-meta">Solutions d'infrastructure, systèmes et réseaux. Aftec Orléans.</p>
-              </li>
-              <li class="card edu-item">
-                <p class="xp-date">Obtenu en 2025</p>
-                <p class="edu-name">Bac Pro Systèmes numériques, option RISC</p>
-                <p class="edu-meta">Réseaux informatiques et systèmes communicants. Lycée des métiers Sully, Nogent-le-Rotrou.</p>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="sub-title">Certifications</h3>
-            <ul class="cert-list">
-              <li class="card cert">
-                <span class="cert-badge" aria-hidden="true"><span><span class="cert-score" data-count="504">504</span><span class="cert-unit">points</span></span></span>
-                <div>
-                  <p class="edu-name">Certification Pix</p>
-                  <p class="edu-meta">Compétences numériques, score de 504 points, 2025.</p>
-                </div>
-              </li>
-              <li class="card cert">
-                <span class="cert-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-                <div>
-                  <p class="edu-name">MOOC SecNumacadémie</p>
-                  <p class="edu-meta">Les bases de la cybersécurité, par l'ANSSI, 2023.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== Mobilité ===================== -->
-    <section class="section" id="mobilite" aria-labelledby="mobilite-title">
-      <div class="wrap mobility-grid">
-        <div>
-          <div class="section-head" data-section-head>
-            <p class="kicker">06 / mobilité</p>
-            <h2 class="section-title" id="mobilite-title">Mobilité</h2>
-            <p class="section-lead">J'habite à Saint-Péravy-la-Colombe, dans le Loiret. Orléans et Châteaudun sont tout proches de chez moi, et je peux m'installer à Bourges, Limoges ou Strasbourg pour la bonne alternance.</p>
-          </div>
-          <p class="licence">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5 5.2 7.5h13.6l2.2 6v4.5H3z"/><path d="M3 13.5h18"/><circle cx="7.5" cy="16" r="1"/><circle cx="16.5" cy="16" r="1"/><path d="M5 18v2M19 18v2"/></svg>
-            Permis B, véhiculé
-          </p>
-          <ul class="city-list" aria-label="Villes où je peux travailler">
-            <li><button class="city-btn is-home" type="button" data-city="home"><span class="city-btn-dot" aria-hidden="true"></span>Saint-Péravy-la-Colombe, mon domicile<span class="city-btn-dep">45</span></button></li>
-            <li><button class="city-btn" type="button" data-city="orleans"><span class="city-btn-dot" aria-hidden="true"></span>Orléans<span class="city-btn-dep">45</span></button></li>
-            <li><button class="city-btn" type="button" data-city="chateaudun"><span class="city-btn-dot" aria-hidden="true"></span>Châteaudun<span class="city-btn-dep">28</span></button></li>
-            <li><button class="city-btn" type="button" data-city="bourges"><span class="city-btn-dot" aria-hidden="true"></span>Bourges<span class="city-btn-dep">18</span></button></li>
-            <li><button class="city-btn" type="button" data-city="limoges"><span class="city-btn-dot" aria-hidden="true"></span>Limoges<span class="city-btn-dep">87</span></button></li>
-            <li><button class="city-btn" type="button" data-city="strasbourg"><span class="city-btn-dot" aria-hidden="true"></span>Strasbourg<span class="city-btn-dep">67</span></button></li>
-          </ul>
-        </div>
-        <figure class="map-frame">
-          <svg class="map-svg" viewBox="26 33 560 534" role="img" aria-labelledby="map-title map-desc">
-            <title id="map-title">Carte de ma mobilité</title>
-            <desc id="map-desc">Carte de la France métropolitaine. Depuis mon domicile à Saint-Péravy-la-Colombe, dans le Loiret, des lignes partent vers Orléans, Châteaudun, Bourges, Limoges et Strasbourg.</desc>
-            <path class="france" d="M297.6 43.1L298.8 47.7L300.5 49.8L300.6 50.9L299.4 52.5L300.1 54.9L299.8 56.1L300.9 57.7L303.3 58.1L305.9 62.1L309.9 64.2L312.0 61.3L317.4 59.4L318.3 59.7L322.2 65.5L321.7 66.3L323.1 73.3L326.2 75.3L330.2 73.7L330.9 74.0L330.9 75.4L334.7 75.9L336.0 77.6L336.7 84.5L337.8 85.5L339.9 82.9L342.7 83.0L344.7 84.0L348.4 83.0L351.7 85.6L352.6 87.6L353.3 87.9L353.4 86.9L354.7 87.1L355.3 88.4L353.7 90.0L352.8 94.6L354.7 94.5L355.7 98.2L353.0 100.5L353.1 102.8L355.4 103.9L358.2 103.5L364.7 104.8L371.3 101.7L372.0 96.6L376.5 92.3L376.7 93.1L378.5 93.4L378.2 96.5L377.7 96.1L377.0 97.6L375.7 103.3L378.5 105.7L377.7 108.6L378.1 112.0L379.4 112.5L382.4 111.8L386.3 114.1L389.4 117.6L392.5 117.2L394.1 118.7L394.1 121.4L395.3 120.7L397.7 121.9L399.7 125.4L399.8 127.4L400.5 127.6L402.9 126.0L404.9 126.5L406.2 124.8L408.6 125.4L409.9 124.3L411.4 124.9L413.2 126.9L416.3 127.7L417.5 129.9L421.6 129.2L422.6 127.5L425.6 126.4L430.3 128.5L433.0 128.0L436.3 129.5L439.3 133.3L438.5 134.1L438.7 135.3L441.8 138.0L443.3 141.4L444.0 141.0L444.6 144.0L448.4 144.4L449.0 143.5L448.7 141.1L451.5 141.0L455.0 142.2L455.0 144.1L456.4 146.2L457.8 144.3L460.3 145.6L464.5 145.9L465.2 144.6L466.5 144.2L467.0 142.9L469.1 142.2L469.3 142.7L471.4 143.0L471.4 144.3L472.8 146.0L476.4 147.5L477.4 148.7L480.7 148.7L482.3 147.9L485.3 148.6L487.9 148.3L493.7 150.9L497.6 151.9L494.3 160.2L492.4 161.2L491.8 162.8L490.1 163.2L489.9 165.1L486.4 168.7L485.0 171.2L485.4 176.2L484.0 178.0L483.1 182.5L483.7 186.0L482.1 187.7L481.8 190.8L479.3 195.0L478.3 198.5L478.4 201.8L480.1 204.4L480.2 206.1L479.0 207.8L478.3 211.0L478.7 212.8L477.4 216.4L478.0 219.2L477.1 220.5L477.6 222.5L480.3 225.7L480.3 227.0L476.6 229.5L477.5 230.5L476.4 230.9L476.9 232.1L476.3 232.8L474.3 232.4L474.8 234.2L473.5 235.6L468.1 236.7L465.5 235.4L465.8 233.0L459.6 232.7L458.3 233.4L459.0 235.2L456.7 236.9L456.7 237.9L454.8 240.8L459.7 239.7L461.2 241.2L461.0 241.8L458.2 244.0L458.3 246.5L449.3 255.5L448.3 259.0L445.8 261.0L440.3 263.5L439.8 265.4L440.7 267.4L439.7 271.0L440.2 273.4L434.4 278.0L429.1 283.4L430.3 285.1L427.4 289.5L427.1 292.3L430.3 294.8L428.9 301.3L424.8 303.0L423.9 304.3L424.9 305.8L424.2 308.0L426.7 307.0L429.7 307.3L430.9 306.7L435.9 301.6L435.7 300.4L434.2 300.2L433.3 297.7L435.2 294.4L436.3 293.3L439.9 292.4L442.9 290.1L447.8 289.4L453.3 290.6L454.3 291.4L453.2 295.2L456.2 299.2L454.4 303.7L454.5 306.5L458.2 307.5L457.5 310.7L460.0 310.9L462.8 313.7L464.3 317.3L461.8 321.1L459.0 321.8L458.7 322.9L457.8 322.3L456.4 323.0L455.7 325.6L456.4 328.8L458.2 330.6L462.9 332.7L462.7 335.7L464.0 339.6L467.5 341.6L468.5 343.5L471.0 344.6L468.7 349.5L469.4 352.9L467.5 355.4L466.5 354.8L463.8 355.8L462.3 358.1L460.8 358.3L461.0 359.7L459.8 360.4L455.6 359.0L451.8 360.9L450.7 362.2L452.7 365.8L455.5 366.9L455.8 371.4L456.6 372.5L460.5 374.9L463.1 374.6L465.8 375.3L466.8 376.6L466.5 378.2L469.0 383.9L465.4 384.1L464.5 386.2L465.0 387.2L461.0 392.5L462.1 395.6L464.4 397.6L462.9 398.7L462.8 401.6L467.4 407.9L469.9 407.8L480.3 412.3L481.6 413.5L490.8 411.0L492.3 409.8L493.6 410.0L493.1 411.8L494.6 413.5L495.3 415.7L493.8 417.3L493.2 419.9L488.2 425.9L487.7 427.1L488.8 431.0L486.4 433.7L485.2 432.7L484.5 433.0L482.5 437.1L479.5 436.9L477.7 439.6L477.4 438.9L475.6 439.1L474.7 441.8L475.5 444.5L474.9 444.9L473.3 443.8L471.4 445.7L471.1 445.1L468.5 445.6L467.8 447.2L468.3 447.8L466.1 451.8L465.3 452.0L464.9 451.3L464.9 452.5L461.9 453.1L460.8 452.4L459.8 453.2L459.5 456.3L457.9 456.6L454.7 461.0L458.7 460.5L457.8 462.4L458.4 464.4L455.7 466.0L455.0 465.3L452.9 465.7L451.7 467.5L447.6 467.8L446.3 469.4L446.6 470.9L445.3 470.9L442.9 469.6L440.5 469.8L438.3 471.1L438.1 473.6L439.3 473.6L439.1 474.2L435.8 474.6L437.2 473.4L436.3 471.7L433.0 472.2L432.6 471.1L429.3 470.4L429.5 469.3L427.2 470.1L428.3 471.5L430.1 472.2L427.1 472.8L426.3 474.2L423.4 472.4L424.5 470.9L423.0 469.7L419.9 468.9L419.0 467.2L417.4 466.8L416.5 468.3L414.9 467.9L413.0 465.6L406.9 466.0L406.0 465.6L406.8 462.7L405.6 459.2L403.7 458.2L401.6 459.7L393.6 459.5L392.4 457.1L393.2 455.6L394.3 454.8L398.9 454.3L400.8 451.6L400.7 450.3L397.5 451.3L396.1 448.8L394.0 448.6L393.0 447.5L392.5 450.8L394.0 451.9L394.6 453.3L394.2 454.5L392.1 455.3L389.4 453.9L387.0 455.1L386.3 456.1L387.1 458.1L388.3 458.0L386.5 459.4L385.6 457.2L382.6 455.1L381.9 449.6L380.0 446.7L381.4 449.4L382.1 455.1L385.2 458.1L385.1 459.1L384.0 459.3L376.2 458.6L375.2 458.0L375.7 454.8L373.0 453.5L368.9 454.0L360.0 453.3L358.1 452.1L357.5 450.8L358.0 449.5L357.0 448.6L351.1 449.3L342.8 456.3L338.3 458.3L333.9 463.5L329.0 463.3L326.3 464.4L318.3 472.9L315.4 481.7L316.0 483.6L315.4 498.7L315.9 502.7L319.3 504.2L321.0 509.3L317.3 509.5L315.0 507.5L311.1 507.2L309.9 508.2L307.8 508.4L305.4 510.3L301.5 510.7L299.5 512.5L300.4 514.3L295.8 513.5L294.5 514.9L292.5 514.2L290.8 511.8L288.9 511.5L285.1 509.3L279.5 509.9L276.6 513.0L273.8 513.5L272.5 512.5L271.2 508.7L265.7 506.2L262.6 505.5L263.1 502.5L264.8 501.8L262.7 500.3L263.1 499.2L258.6 498.7L255.5 497.0L253.0 497.3L252.4 499.5L251.6 499.9L248.9 494.9L247.9 494.4L248.1 493.7L240.5 493.6L238.2 490.1L234.1 489.4L232.7 488.6L231.5 489.2L227.3 486.5L223.9 485.7L222.1 485.7L220.9 486.7L220.8 490.0L220.1 491.0L221.4 492.6L220.4 494.3L210.4 493.9L209.1 492.1L205.8 494.6L204.5 492.4L201.7 491.4L193.4 493.3L190.2 491.5L188.9 489.1L188.8 487.1L185.8 487.6L185.4 486.5L182.5 484.3L181.9 485.3L181.4 485.0L178.4 487.0L174.1 485.9L174.0 487.1L172.6 487.7L169.6 483.4L166.2 481.3L165.5 478.0L158.2 477.6L155.1 475.3L151.9 474.0L150.3 474.1L144.1 470.3L144.3 468.8L145.2 468.1L144.4 467.9L142.8 468.9L141.9 472.0L139.2 471.8L137.2 469.2L140.6 464.8L141.1 460.7L140.0 459.5L138.6 459.7L135.9 458.2L134.4 458.5L133.9 459.8L132.9 460.1L131.8 459.5L131.8 457.5L130.7 456.8L127.7 457.4L127.5 455.8L125.9 454.5L126.2 452.2L126.9 452.7L131.4 451.7L134.1 449.5L139.2 442.5L145.7 419.1L149.0 404.0L150.8 393.2L150.6 390.4L153.6 384.7L156.9 385.4L159.0 384.7L158.4 382.1L154.5 378.6L152.0 382.3L150.6 386.5L154.4 360.2L156.5 351.7L157.7 340.4L159.4 337.1L160.9 336.3L161.2 339.3L166.0 343.0L171.4 350.0L172.6 359.7L175.1 365.3L178.4 368.6L178.6 373.2L179.1 373.6L178.7 370.6L179.2 369.2L177.1 366.5L179.3 366.8L180.9 368.1L180.0 366.3L176.9 364.9L174.9 362.4L173.3 348.2L170.7 341.8L160.2 331.4L157.9 330.3L156.3 328.5L154.3 328.4L155.2 324.0L157.7 323.4L158.5 323.4L161.6 327.1L164.1 328.5L159.2 323.4L158.4 320.1L161.6 317.7L160.9 315.8L161.8 315.1L160.3 312.1L161.6 312.8L162.6 311.1L161.4 310.1L161.1 307.6L159.9 306.8L160.3 306.2L159.0 305.3L159.2 304.6L157.3 304.3L157.0 303.5L158.3 300.7L161.0 299.2L161.1 296.8L160.4 295.7L158.6 295.4L157.2 296.1L157.3 297.9L156.2 297.6L155.0 295.6L152.2 293.8L148.7 293.9L147.7 290.4L142.4 288.9L142.2 287.6L140.2 287.2L137.5 285.3L136.7 283.1L136.9 285.1L136.3 285.1L135.6 279.6L132.7 274.3L131.1 273.4L127.9 268.5L125.5 266.9L125.4 262.9L126.6 261.8L126.5 260.9L128.5 259.6L131.0 255.6L129.7 252.5L127.6 251.1L122.1 249.3L125.0 248.1L125.5 242.6L126.7 241.7L131.0 241.4L133.3 242.6L134.8 242.6L134.3 243.4L138.3 246.2L141.2 246.7L139.0 245.9L134.9 241.9L131.2 240.3L126.2 240.3L121.2 243.6L119.8 243.2L117.9 241.2L116.6 241.1L116.2 242.2L115.0 242.0L111.7 240.1L114.2 240.7L115.7 239.9L114.1 237.6L113.4 239.0L113.0 236.6L111.5 235.5L114.6 234.0L115.9 234.4L115.9 235.2L117.7 233.7L115.6 233.2L116.0 232.5L114.3 231.6L114.3 229.9L119.0 229.4L116.8 229.2L113.5 227.8L109.6 228.4L109.3 228.0L111.5 226.3L109.2 226.9L109.8 227.6L108.1 227.2L107.5 228.8L106.4 228.2L102.0 228.4L100.9 226.2L99.4 225.2L101.1 224.9L101.5 226.0L102.2 225.6L102.7 226.1L103.1 225.0L105.5 226.1L107.6 223.3L107.1 221.3L107.5 222.3L106.8 222.6L107.3 223.0L106.8 223.4L104.6 221.8L106.0 222.3L105.7 221.6L104.1 221.0L104.6 221.3L101.9 221.7L101.1 222.7L99.3 223.2L99.5 222.4L98.5 222.8L98.9 220.9L97.5 219.4L97.6 222.6L98.5 224.8L96.5 223.0L96.1 223.9L95.9 222.3L95.7 223.7L94.7 223.2L93.6 223.8L91.8 222.5L91.5 226.7L92.8 229.0L91.1 228.9L91.2 222.4L89.2 220.0L89.9 217.9L92.7 216.8L92.5 215.3L91.9 215.6L92.0 214.2L91.4 214.7L90.0 214.3L91.0 216.3L89.3 216.9L89.7 217.7L88.4 219.1L87.1 217.5L83.8 216.5L86.5 217.0L83.9 215.7L86.9 211.9L83.1 214.3L83.6 215.4L80.6 215.8L77.9 211.5L74.8 211.3L71.7 210.1L71.1 209.2L69.2 210.0L66.5 209.4L65.4 206.4L62.9 203.8L62.1 203.5L62.2 204.6L61.0 206.2L60.3 206.0L61.4 205.3L60.0 206.0L57.7 204.4L57.0 201.9L56.6 203.4L57.5 204.9L55.9 205.6L54.8 204.4L54.8 206.2L55.8 206.7L54.5 207.7L53.0 208.2L47.7 207.4L48.9 204.5L48.3 201.6L46.4 198.1L43.0 195.1L41.6 196.1L40.6 194.9L36.1 193.7L37.3 192.0L37.8 192.4L49.7 191.0L52.2 191.6L52.9 189.7L52.1 186.8L50.0 185.6L49.6 184.6L48.7 184.8L46.9 183.5L45.9 183.7L43.9 186.8L43.0 186.9L43.5 182.3L40.9 181.9L41.0 180.8L43.0 180.8L43.7 178.2L44.8 178.3L44.2 180.2L45.0 180.7L48.3 180.8L50.0 181.7L54.1 181.3L53.1 181.6L53.9 181.9L56.8 181.2L55.3 181.0L55.2 180.3L54.4 180.8L53.8 180.0L52.0 180.0L54.2 178.0L52.1 178.6L52.2 177.8L51.7 178.5L51.1 178.2L50.0 178.9L49.1 178.9L49.2 178.3L47.4 178.8L49.7 176.2L53.8 174.2L42.4 177.6L39.2 176.5L38.6 177.7L36.8 177.5L36.0 175.5L36.7 174.8L36.2 172.3L37.6 170.4L36.8 169.4L38.4 166.3L39.2 165.5L39.9 165.9L40.2 165.1L42.0 164.9L44.3 166.0L43.4 164.0L46.1 164.3L45.1 162.7L50.6 162.5L50.1 161.7L53.1 160.8L54.6 161.7L54.2 162.9L56.6 162.3L58.3 162.8L57.6 162.1L59.2 160.7L62.5 160.6L63.1 161.3L63.5 159.9L66.5 159.1L66.8 163.2L69.1 162.2L68.5 163.0L70.4 165.0L70.4 162.0L71.1 162.9L71.2 160.9L72.2 159.6L76.4 161.8L78.2 161.6L78.1 162.5L80.0 163.0L80.6 162.7L80.4 160.3L82.2 160.1L80.7 157.2L83.2 154.6L86.5 156.0L85.9 156.7L87.2 156.8L92.2 155.0L93.4 153.8L94.2 154.7L93.4 158.0L96.4 154.5L98.3 154.2L98.6 156.6L96.6 160.1L99.0 156.8L101.0 157.2L99.6 158.8L103.5 160.3L102.8 162.1L106.7 166.4L107.0 169.7L110.4 171.9L109.6 173.3L111.3 174.8L111.6 173.1L113.7 173.1L115.7 170.7L119.7 168.5L118.8 167.7L120.4 167.3L121.4 168.2L122.4 167.9L125.0 165.5L126.2 167.1L124.3 169.1L124.9 169.7L127.1 168.2L128.3 172.0L129.1 170.2L129.7 172.1L130.2 170.5L131.5 170.7L130.9 169.2L134.2 168.7L135.9 172.1L136.3 176.2L137.9 175.2L136.9 174.4L136.5 172.1L137.5 172.9L135.9 171.5L135.0 169.1L136.7 166.9L138.4 166.8L138.2 166.3L141.8 165.8L141.0 169.7L143.3 171.1L148.7 171.1L151.0 170.1L153.8 170.6L157.7 170.0L159.0 170.6L157.6 169.1L155.9 169.3L155.5 168.2L153.9 167.4L152.2 164.6L152.0 160.5L150.8 159.0L151.7 158.3L152.4 155.2L153.2 154.5L152.5 153.2L153.4 149.4L154.8 149.3L153.3 148.8L152.2 150.2L151.7 149.4L152.0 146.5L151.4 145.3L153.0 143.3L152.2 143.2L151.7 139.3L152.0 138.7L153.9 138.8L151.5 138.1L151.2 139.0L149.7 135.7L150.3 135.3L148.6 133.0L149.4 133.0L149.1 131.5L148.4 132.4L146.4 130.6L146.7 129.9L145.0 129.8L145.2 126.5L143.1 121.7L144.5 120.1L145.0 117.1L144.1 114.7L141.5 113.7L142.0 111.2L145.4 111.9L146.2 113.3L152.8 115.1L153.2 115.9L154.5 115.2L156.6 115.4L158.1 113.7L160.3 113.0L165.3 114.1L166.3 118.0L164.9 119.9L163.6 120.2L163.4 121.4L164.8 125.0L167.5 129.4L167.1 132.6L168.3 132.3L169.2 133.2L169.9 133.1L169.8 131.4L171.2 130.6L175.7 131.1L179.8 132.8L188.1 134.1L189.5 133.5L191.7 134.5L194.1 134.6L200.8 138.2L201.7 137.5L209.0 135.6L214.4 131.5L223.2 129.8L226.1 127.7L223.6 129.1L220.7 129.4L213.9 127.9L211.6 126.0L215.8 116.0L230.3 108.1L233.1 107.2L236.1 107.4L252.2 102.2L260.5 94.5L262.8 89.6L268.0 91.0L267.0 89.9L267.8 89.5L266.4 89.2L263.6 86.3L263.9 82.5L264.7 81.0L266.1 81.3L264.1 79.5L264.9 77.3L265.1 72.6L266.2 71.8L265.3 70.3L264.8 64.7L266.3 58.7L265.6 54.4L268.0 53.4L270.6 50.5L277.2 47.7L284.4 46.6L290.7 44.5L293.0 44.8L297.6 43.1ZM536.1 513.5L536.4 512.8L535.3 511.7L540.8 509.7L538.0 507.3L537.2 507.7L538.4 506.3L537.4 505.6L535.1 506.5L534.8 504.5L534.9 503.9L536.7 503.8L537.2 502.2L539.0 501.3L539.6 499.0L538.7 498.6L539.0 496.9L540.9 495.7L540.4 493.1L541.0 493.8L543.5 493.8L544.2 492.5L544.0 491.4L552.4 488.4L555.9 483.7L560.6 483.8L563.1 486.3L564.8 482.1L564.2 479.0L562.8 477.3L563.8 475.8L563.5 473.8L564.7 472.3L563.6 469.1L564.3 467.9L566.7 467.4L568.4 468.7L569.9 477.1L569.1 487.6L570.8 490.8L572.3 491.4L571.1 489.0L572.9 491.5L574.1 498.3L573.8 501.7L575.3 505.8L576.0 513.8L575.6 516.1L570.5 524.7L571.6 538.0L570.3 539.8L570.9 539.7L570.7 541.3L569.6 541.7L569.8 542.9L567.6 542.7L567.3 543.7L567.8 544.5L569.7 543.7L570.2 544.1L569.7 545.5L566.9 547.8L567.4 551.2L565.0 552.5L565.7 553.5L565.2 554.7L566.7 553.4L565.8 556.5L564.6 556.8L560.6 555.3L561.5 553.5L559.2 552.2L559.7 551.1L558.0 552.3L557.9 551.6L557.2 552.0L556.5 551.2L553.8 551.1L550.0 549.4L550.3 548.4L547.9 547.9L547.8 546.7L547.0 546.1L547.7 543.5L548.5 543.8L550.6 542.6L552.4 540.1L547.0 539.6L546.4 539.1L546.7 538.0L543.2 538.9L543.4 538.2L541.5 537.9L543.6 537.0L543.4 534.8L546.4 533.5L544.9 532.5L546.5 531.7L545.9 531.0L546.8 529.0L545.1 527.7L539.2 529.9L539.3 528.3L537.9 526.3L540.6 525.6L540.8 523.7L543.9 521.2L541.8 518.5L540.3 518.8L539.8 517.9L537.3 517.4L537.5 516.8L536.0 516.4L537.4 515.6L536.3 515.3L536.8 514.2L536.1 513.5ZM156.1 315.9L155.8 316.4L157.5 318.4L156.7 322.1L156.1 322.9L155.4 322.5L154.3 319.1L150.2 313.9L149.4 309.6L151.8 310.6L154.2 312.9L155.2 312.7L156.1 315.9ZM154.4 304.4L148.8 301.1L146.8 301.4L144.4 298.6L146.5 298.2L147.7 298.9L147.4 299.5L146.2 299.1L146.7 300.3L149.8 299.7L149.2 300.4L149.8 300.7L153.5 301.6L155.3 304.1L154.4 304.4ZM123.0 257.8L125.1 259.4L124.9 262.0L123.2 259.1L122.3 258.4L121.3 258.8L120.8 257.9L119.8 255.0L121.9 255.0L123.2 255.7L123.0 257.8ZM91.0 236.8L92.9 237.5L92.7 238.5L91.6 238.8L87.0 237.5L86.4 237.0L85.9 233.6L86.7 233.0L91.0 236.8Z"/>
-            <g class="map-links">
-            <path class="map-link" data-to="orleans" d="M267 209Q272.6 209.1 274.5 214.4"/>
-            <path class="map-link" data-to="chateaudun" d="M267 209Q262 202.5 254.1 205"/>
-            <path class="map-link" data-to="bourges" d="M267 209Q290.4 228.4 291.8 258.8"/>
-            <path class="map-link" data-to="limoges" d="M267 209Q232.2 263.1 248.6 325.3"/>
-            <path class="map-link" data-to="strasbourg" d="M267 209Q367.2 143.7 483 173.5"/>
-            </g>
-            <g class="map-cities">
-            <g class="city is-home" data-city="home" data-side="top" data-x="267" data-y="209">
-              <circle class="city-pulse" cx="267" cy="209" r="6"/>
-              <circle class="city-dot" cx="267" cy="209" r="6"/>
-              <text class="city-label" x="267" y="197" text-anchor="middle">Domicile</text>
-            </g>
-            <g class="city" data-city="orleans" data-side="right" data-x="274.5" data-y="214.4">
-              <circle class="city-pulse" cx="274.5" cy="214.4" r="6"/>
-              <circle class="city-dot" cx="274.5" cy="214.4" r="6"/>
-              <text class="city-label" x="284.5" y="219.4" text-anchor="start">Orléans</text>
-            </g>
-            <g class="city" data-city="chateaudun" data-side="left" data-x="254.1" data-y="205">
-              <circle class="city-pulse" cx="254.1" cy="205" r="6"/>
-              <circle class="city-dot" cx="254.1" cy="205" r="6"/>
-              <text class="city-label" x="244.1" y="210" text-anchor="end">Châteaudun</text>
-            </g>
-            <g class="city" data-city="bourges" data-side="right" data-x="291.8" data-y="258.8">
-              <circle class="city-pulse" cx="291.8" cy="258.8" r="6"/>
-              <circle class="city-dot" cx="291.8" cy="258.8" r="6"/>
-              <text class="city-label" x="301.8" y="263.8" text-anchor="start">Bourges</text>
-            </g>
-            <g class="city" data-city="limoges" data-side="right" data-x="248.6" data-y="325.3">
-              <circle class="city-pulse" cx="248.6" cy="325.3" r="6"/>
-              <circle class="city-dot" cx="248.6" cy="325.3" r="6"/>
-              <text class="city-label" x="258.6" y="330.3" text-anchor="start">Limoges</text>
-            </g>
-            <g class="city" data-city="strasbourg" data-side="left" data-x="483" data-y="173.5">
-              <circle class="city-pulse" cx="483" cy="173.5" r="6"/>
-              <circle class="city-dot" cx="483" cy="173.5" r="6"/>
-              <text class="city-label" x="473" y="178.5" text-anchor="end">Strasbourg</text>
-            </g>
-            </g>
-          </svg>
-          <figcaption class="map-caption">Touchez ou survolez une ville pour afficher son nom</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ===================== Contact ===================== -->
-    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact-grid">
-        <div class="section-head" data-section-head>
-          <p class="kicker">07 / contact</p>
-          <h2 class="section-title" id="contact-title">Parlons de votre alternance</h2>
-          <p class="section-lead">Vous recrutez un alternant en administration systèmes et réseaux pour septembre 2027&nbsp;? Écrivez-moi ou appelez-moi.</p>
-          <p class="contact-cta">
-            <a class="btn btn-primary" href="CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv-contact" data-goatcounter-title="Téléchargement du CV (contact)">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
-              Télécharger mon CV <span class="btn-note">PDF</span>
-            </a>
-          </p>
-        </div>
-
-        <div>
-          <ul class="contact-list">
-            <li class="contact-row" data-reveal-item>
-              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
-              <span class="contact-text">
-                <span class="contact-label">E-mail</span>
-                <span class="contact-value" data-contact="email">activez JavaScript pour l'afficher</span>
-              </span>
-              <button class="copy-btn" type="button" data-copy="email" hidden>Copier</button>
-            </li>
-            <li class="contact-row" data-reveal-item>
-              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.9l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v2.9a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span>
-              <span class="contact-text">
-                <span class="contact-label">Téléphone</span>
-                <span class="contact-value" data-contact="phone">activez JavaScript pour l'afficher</span>
-              </span>
-              <button class="copy-btn" type="button" data-copy="phone" hidden>Copier</button>
-            </li>
-            <!-- LinkedIn : remplacer A-COMPLETER par l'adresse de ton profil, puis supprimer l'attribut hidden ci-dessous -->
-            <li class="contact-row" data-reveal-item>
-              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></span>
-              <span class="contact-text">
-                <span class="contact-label">LinkedIn</span>
-                <a class="contact-value" href="https://fr.linkedin.com/in/baptiste-counil" rel="me noopener" data-goatcounter-click="contact-linkedin">Mon profil LinkedIn</a>
-              </span>
-            </li>
-          </ul>
-          <p class="contact-note">Mon e-mail et mon téléphone s'affichent grâce à JavaScript, pour les cacher aux robots qui collectent les adresses.</p>
-        </div>
-      </div>
+      <ol class="rows">
+          <li class="row" data-reveal-item>
+            <p class="row-date">oct. 2025 à juil. 2027</p>
+            <div><h3 class="row-title">DGFiP</h3><p class="row-sub">ESI d'Orléans</p></div>
+            <ul class="bullets"><li>Support de niveau 2 sur un parc d'environ 1&nbsp;000 postes répartis sur plusieurs sites</li><li>Prise en charge et résolution des tickets d'incidents</li></ul>
+          </li>
+          <li class="row" data-reveal-item>
+            <p class="row-date">févr. 2025</p>
+            <div><h3 class="row-title">Planet Informatique</h3><p class="row-sub">Nogent-le-Rotrou</p></div>
+            <ul class="bullets"><li>Remplacement de composants défectueux sur des ordinateurs portables</li><li>Gestion du stock de pièces de rechange avec l'équipe technique</li></ul>
+          </li>
+          <li class="row" data-reveal-item>
+            <p class="row-date">juin 2023, nov. 2023, sept. 2024</p>
+            <div><h3 class="row-title">Koesio Corporate IT</h3><p class="row-sub">Agence de Saran</p></div>
+            <ul class="bullets"><li>Installation et configuration de pare-feu Fortinet pour des collèges</li><li>Configuration de pare-feu Fortinet et Cisco, et de switchs</li></ul>
+          </li>
+      </ol>
+      <p class="section-cta"><a class="link-arrow" href="/parcours/"><span class="roll"><span class="roll-text" data-text="Tout mon parcours">Tout mon parcours</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></a></p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© 2026 Baptiste Counil. Site fait main, sans cookie.</p>
-      <ul class="footer-links">
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-        <li><a href="donnees-personnelles.html">Données personnelles</a></li>
-      </ul>
+    <div class="wrap">
+      <div class="footer-cta">
+        <div>
+          <p class="label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>Contact</p>
+          <p class="footer-title" data-reveal="lines">Parlons de votre <span class="serif">alternance</span></p>
+        </div>
+        <a class="btn-round" href="/contact/" data-magnetic><span>Me contacter</span></a>
+      </div>
+      <div class="footer-contacts">
+        <span class="pill" data-contact="email">E-mail affiché avec JavaScript</span>
+        <span class="pill" data-contact="phone">Téléphone affiché avec JavaScript</span>
+        <a class="pill" href="https://fr.linkedin.com/in/baptiste-counil" rel="me noopener" data-goatcounter-click="contact-linkedin"><span class="roll"><span class="roll-text" data-text="LinkedIn">LinkedIn</span></span></a>
+        <a class="pill" href="/CV_Baptiste_Counil.pdf" download data-goatcounter-click="telechargement-cv-pied"><span class="roll"><span class="roll-text" data-text="Mon CV en PDF">Mon CV en PDF</span></span></a>
+      </div>
+      <div class="footer-bottom">
+        <div><span class="label">Version</span>2026 © Baptiste Counil. Site fait main, sans cookie.</div>
+        <div><span class="label">Heure locale à Orléans</span><time class="clock" data-clock>Orléans</time></div>
+        <ul class="footer-links">
+          <li><a href="/mentions-legales.html"><span class="roll"><span class="roll-text" data-text="Mentions légales">Mentions légales</span></span></a></li>
+          <li><a href="/donnees-personnelles.html"><span class="roll"><span class="roll-text" data-text="Données personnelles">Données personnelles</span></span></a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>

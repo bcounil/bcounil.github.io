@@ -19,19 +19,19 @@ function buildEmail() {
 
 function buildPhone() {
   const parts = PHONE_PARTS.map(reverse);
-  const international = parts.join('');
-  const national = '0' + parts.slice(1).join(' ');
-  return { international, national };
+  return { international: parts.join(''), national: '0' + parts.slice(1).join(' ') };
 }
 
-function makeLink(placeholder, href, text, trackId) {
-  const a = document.createElement('a');
-  a.className = placeholder.className;
-  a.href = href;
-  a.textContent = text;
-  a.dataset.goatcounterClick = trackId;
-  placeholder.replaceWith(a);
-  return a;
+// Remplace chaque emplacement par un vrai lien cliquable
+function fill(selector, href, text, trackId) {
+  document.querySelectorAll(selector).forEach((slot) => {
+    const a = document.createElement('a');
+    a.className = slot.className;
+    a.href = href;
+    a.textContent = text;
+    a.dataset.goatcounterClick = trackId;
+    slot.replaceWith(a);
+  });
 }
 
 async function copyText(button, value) {
@@ -49,15 +49,11 @@ async function copyText(button, value) {
 export function initContact() {
   const email = buildEmail();
   const phone = buildPhone();
-
-  const emailSlot = document.querySelector('[data-contact="email"]');
-  const phoneSlot = document.querySelector('[data-contact="phone"]');
-  if (emailSlot) makeLink(emailSlot, 'mailto:' + email, email, 'contact-email');
-  if (phoneSlot) makeLink(phoneSlot, 'tel:' + phone.international, phone.national, 'contact-telephone');
+  fill('[data-contact="email"]', 'mailto:' + email, email, 'contact-email');
+  fill('[data-contact="phone"]', 'tel:' + phone.international, phone.national, 'contact-telephone');
 
   const values = { email, phone: phone.national };
   const labels = { email: t('copyEmail'), phone: t('copyPhone') };
-
   if (navigator.clipboard && window.isSecureContext) {
     document.querySelectorAll('[data-copy]').forEach((button) => {
       const key = button.dataset.copy;
