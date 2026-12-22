@@ -67,7 +67,8 @@ Les liens et les fichiers utilisent des chemins qui commencent par `/` (par exem
 ## Image d'aperçu LinkedIn
 
 L'image `docs/assets/img/og-image.png` (1200 x 630) est générée à partir de `og-image.svg`.
-Elle reprend encore les couleurs de l'ancien site. Après une modification du SVG, pour refaire le PNG
+Elle reprend le style de l'accueil et la carte de la page Contact. Les polices intégrées au SVG ne contiennent que
+les lettres utilisées : pour changer un texte, il faut les régénérer. Après une modification du SVG, pour refaire le PNG
 sous Windows avec Edge (PowerShell, dans le dossier `docs/assets/img`) :
 
 ```powershell
