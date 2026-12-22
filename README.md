@@ -23,6 +23,9 @@ C'est le lien mis sur LinkedIn.
 
 Chaque page contient la même balise CSP, le même en-tête, le même menu et le même pied de page.
 Une modification de l'un d'eux doit être reportée dans toutes les pages.
+Les lignes `modulepreload` de l'en-tête annoncent au navigateur les fichiers JavaScript à charger : si un fichier de
+`assets/js/` importé par `main.js` est ajouté, renommé ou supprimé, les mettre à jour dans toutes les pages.
+La page d'accueil et la page Contact contiennent en plus un bloc `application/ld+json` (données lues par Google).
 Les liens et les fichiers utilisent des chemins qui commencent par `/` (par exemple `/assets/css/style.css`).
 
 ## Les fichiers communs
@@ -83,6 +86,8 @@ LinkedIn garde l'ancien aperçu en cache : passer l'adresse du site dans le Post
 
 Télécharger les paquets `gsap` et `lenis` sur npm, puis copier dans `docs/assets/vendor/` :
 `dist/gsap.min.js`, `dist/ScrollTrigger.min.js`, `dist/SplitText.min.js`, `dist/DrawSVGPlugin.min.js`
-(paquet `gsap`), et `dist/lenis.min.js`, `dist/lenis.css` (paquet `lenis`).
+(paquet `gsap`), et `dist/lenis.min.js` (paquet `lenis`).
+Le contenu de `dist/lenis.css` est à recopier dans la rubrique « Lenis » en haut de `docs/assets/css/style.css`,
+pour éviter au navigateur de télécharger un fichier de plus avant d'afficher la page.
 Vérifier ensuite toutes les pages : console du navigateur sans erreur, animations et rideau qui fonctionnent.
 GSAP 4 et Lenis 2 changent leur fonctionnement : ne pas les installer sans relire le code.
