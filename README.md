@@ -45,6 +45,8 @@ Les liens et les fichiers utilisent des chemins qui commencent par `/` (par exem
 | `assets/js/count.js` | Statistiques GoatCounter (copie du script officiel) |
 | `assets/vendor/` | GSAP 3.15.1 (avec ScrollTrigger, SplitText, DrawSVG) et Lenis 1.3.30 |
 | `assets/fonts/` | Inter Tight, Instrument Serif, IBM Plex Mono (licence OFL) |
+| `favicon.ico`, `assets/img/favicon*`, `assets/img/icon-*.png` | Icône du site, en plusieurs tailles. Toutes viennent de `favicon.svg` : les refaire si le dessin change |
+| `manifest.json` | Nom, couleurs et icônes du site pour les téléphones |
 | `assets/img/projets/` | Une illustration SVG par projet |
 
 ## Modifications courantes
